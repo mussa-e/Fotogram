@@ -1,0 +1,242 @@
+html, body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    height: 100%;
+    font-family: "Ubuntu Condensed";
+    overflow: auto;
+}
+
+body.no-scroll {
+    overflow: hidden;
+  }
+
+  .blurred {
+    filter: blur(5px);
+  }
+
+header {
+    height: 80px;
+    padding: 0 80px 0 80px;
+    background-color: #0e0e24;
+    display: flex;
+}
+.logo-div {
+    display: flex;
+    padding: 16px 0 16px 0;
+    
+}
+.logo-div img {
+    width: 250px;
+}
+
+main {
+    display: flex;
+    flex: 1;
+    color: white;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 80px 0 80px;
+    background-color: #1a1a31;
+}
+
+h1 {
+    text-align: center;
+    padding-top: 40px;
+    padding-bottom: 100px;
+    font-size: 40px;
+    filter: drop-shadow(0px 0px 4px #FFFFFF);
+}
+
+
+.pic-section {
+    margin-bottom: 32px;
+    gap: 32px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+}
+.pic img {
+    height: 200px;
+    width: 200px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+.pic img:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+    transition: transform 0.75s ease;
+}
+
+footer {
+    background-color: #0e0e24;
+    height: 80px;
+    padding: 40px 160px 40px 160px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.footer-div {
+    display: flex;
+    justify-content: center;
+}
+.footer-div a {
+    margin: 0 48px 0 48px;
+}
+.footer-div img {
+    width: 30px;
+    height: 30px;
+}
+.footer-div img:hover {
+    filter: drop-shadow(0px 0px 4px #FFFFFF);
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.344);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.d_none {
+    display: none;
+}
+
+.gen-img-div-wrapper {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1001;
+}
+.gen-img-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 700px;
+    height: 700px;
+    opacity: 1;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.gen-img-div.fade {
+    opacity: 0;
+}
+
+.gen-img-div img {
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 24px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    border: 12px solid #615916;
+    border-radius: 8px;
+}
+
+.arrow {
+    position: absolute;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+}
+.left-arrow {
+    left: 10px;
+}
+.right-arrow {
+    right: 10px;
+}
+
+.icon-bar {
+    display: flex;
+    gap: 80px;
+    position: absolute;
+    bottom: 125px;
+    left: 20px;
+    font-size: 24px;
+}
+
+.icon-like {
+    color: red;
+}
+.icon-like:hover {
+    cursor: pointer;
+    color: red;
+    transform: scale(1.2);
+    transition: transform 0.75s ease;
+}
+    
+.like-container {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.like-count {
+    font-weight: bold;
+    color: rgb(218 154 35); 
+    transition: transform 0.2s ease;
+}
+
+.like-container:active .like-count {
+    transform: scale(1.3);
+}
+
+.icon-comment {
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    color: white;
+}
+
+.icon-comment:hover {
+    transform: scale(1.8);
+    cursor: pointer;
+    color: rgb(255, 255, 255);
+    transition: transform 0.75s ease;
+}
+
+.icon-comment::after {
+    content: attr(data-description);
+    position: absolute;
+    bottom: 125%; 
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #65717e;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+    font-size: 12px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    font-family: "Ubuntu Condensed";
+    font-weight: 100;
+}
+
+.icon-comment:hover::after {
+    opacity: 1;
+}
+
+.potrait-div {
+    gap: 24px;
+    align-items: center;
+    display: flex;
+    color: wheat;
+    text-align: center;
+}
+.potrait-div img {
+    width: 80px;
+    height: 80px;
+    border-radius: 48px;
+    object-fit: cover;
+}
+

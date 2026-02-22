@@ -1,0 +1,46 @@
+@media (max-width: 800px){
+    header{
+        justify-content: center;
+    }
+
+    .gen-img-div {
+        width: calc(700px - ((800px - 100vw) * 0.9));
+        height: calc(700px - ((800px - 100vw) * 0.6));
+        padding-right: 14px;
+    }
+
+    footer {
+        gap: 24px;
+        flex-direction: column;
+        height: auto;
+    }
+
+    .footer-div a {
+        margin: 0 24px 0 24px;
+    }
+}
+
+@media (max-width:500px){
+    .logo-div img {
+        width: 200px;
+    }
+
+    .arrow{
+        font-size: 30px;
+    }
+
+    .gen-img-div img {
+        border: 8px solid #615916;
+        
+    }
+
+    .icon-comment:hover {
+        transform: scale(1.4);
+    }
+}
+
+@media (max-width:340px){
+    footer {
+        padding: 40px 140px 40px 140px;
+    }
+}
